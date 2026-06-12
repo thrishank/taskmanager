@@ -30,7 +30,7 @@ thiserror = "2"
 
 argon2 = "0.5"
 
-jsonwebtoken = "10"
+jsonwebtoken = { version = "10", features = ["rust_crypto"] }
 
 moka = { version = "0.12", features = ["future"] }
 anyhow = "1.0.102"
